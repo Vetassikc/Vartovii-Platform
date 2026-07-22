@@ -1,11 +1,12 @@
 # Vartovii
 
-Machine-verifiable trust decisions for Web3 risk and corporate due diligence.
+Evidence-bound trust intelligence and audit-scope readiness.
 
-Vartovii turns fragmented public signals into verifiable trust outputs for
-analysts, operators, and autonomous systems. We help teams evaluate tokens,
-contracts, wallets, employers, and public reputation workflows using transparent
-scoring, source attribution, and production-ready delivery surfaces.
+Vartovii turns fragmented public signals into reviewable trust outputs for
+analysts and operators. The current commercial workflow is the Audit Scope
+Readiness Sprint: a commit-bound scope and evidence handoff for small public EVM
+teams preparing to request an external audit quote. It is not a smart contract
+audit, vulnerability review, or security assurance.
 
 ## What This Repository Is
 
@@ -25,6 +26,15 @@ pipelines, deployment credentials, or internal scoring infrastructure.
 ## Product Overview
 
 Vartovii operates one trust engine across two immediate markets.
+
+### Audit Scope Readiness
+
+The current founder-led commercial offer prepares one frozen public EVM
+repository for consistent audit quoting. The open audit-scope template can be
+used without hiring Vartovii:
+
+- [Audit quote preparation guide](https://vartovii.com/resources/audit-quote-preparation/)
+- [Buyer-fillable audit-scope.yml template](https://vartovii.com/samples/audit-scope-template.v0.1.yaml)
 
 ### Web3 Intelligence
 
@@ -108,15 +118,24 @@ Vartovii is built to address three recurring failures in high-stakes workflows:
 
 ## Current Live Surfaces
 
-| Surface       | URL                                                                  | Purpose                                 |
-| ------------- | -------------------------------------------------------------------- | --------------------------------------- |
-| Main platform | [sentryanalytic.com](https://sentryanalytic.com)                     | Live Vartovii application               |
-| Documentation | [docs.sentryanalytic.com](https://docs.sentryanalytic.com)           | User-facing and technical documentation |
-| Changelog     | [changelog.sentryanalytic.com](https://changelog.sentryanalytic.com) | Product and release updates             |
-| X             | [x.com/vartovii](https://x.com/vartovii)                             | Public product presence                 |
+| Surface       | URL                                                      | Purpose                                 |
+| ------------- | -------------------------------------------------------- | --------------------------------------- |
+| Main platform | [vartovii.com](https://vartovii.com)                     | Live Vartovii application               |
+| Documentation | [docs.vartovii.com](https://docs.vartovii.com)           | User-facing and technical documentation |
+| Changelog     | [changelog.vartovii.com](https://changelog.vartovii.com) | Product and release updates             |
+| X             | [x.com/vartovii](https://x.com/vartovii)                 | Public product presence                 |
 
-Note: brand migration from SentryAnalytic to Vartovii is in progress across
-public surfaces.
+## Entity Identity
+
+- The current core product is the Vartovii software published at
+  [vartovii.com](https://vartovii.com).
+- [`Vartovii-Sentinel-8004`](https://github.com/Vetassikc/Vartovii-Sentinel-8004)
+  and
+  [`vartovii-trust-agent`](https://github.com/Vetassikc/vartovii-trust-agent)
+  are standalone hackathon experiments. Their demo capabilities are not claims
+  about the current core product.
+- Vartovii Analytics is not affiliated with similarly named military training or
+  simulation products.
 
 ## Operational Posture
 
@@ -143,13 +162,12 @@ Public-facing product surfaces are operated with:
 
 ## Contact
 
-- Product: [sentryanalytic.com](https://sentryanalytic.com)
-- Docs: [docs.sentryanalytic.com](https://docs.sentryanalytic.com)
-- Changelog:
-  [changelog.sentryanalytic.com](https://changelog.sentryanalytic.com)
+- Product: [vartovii.com](https://vartovii.com)
+- Docs: [docs.vartovii.com](https://docs.vartovii.com)
+- Changelog: [changelog.vartovii.com](https://changelog.vartovii.com)
 - X: [x.com/vartovii](https://x.com/vartovii)
-- Security: `sentry@sentryanalytic.com`
-- Partnerships: `sentry@sentryanalytic.com`
+- Security: `security@vartovii.com`
+- Partnerships: `invest@vartovii.com`
 
 ## Disclaimer
 

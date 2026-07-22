@@ -12,7 +12,7 @@ Do not publish vulnerabilities in public issues or discussions.
 If you believe you have found a security issue affecting Vartovii, report it
 privately to:
 
-- `sentry@sentryanalytic.com`
+- `security@vartovii.com`
 
 Please include, when possible:
 

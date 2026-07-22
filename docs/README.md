@@ -16,7 +16,7 @@ This directory contains the public repository documentation for Vartovii.
 
 For the current live docs experience, use:
 
-- [docs.sentryanalytic.com](https://docs.sentryanalytic.com)
+- [docs.vartovii.com](https://docs.vartovii.com)
 
 ## Public Surface Purpose
 

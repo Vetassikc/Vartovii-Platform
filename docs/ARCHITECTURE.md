@@ -61,10 +61,10 @@ Primary use cases:
 
 ## Delivery Surfaces
 
-- main platform at [sentryanalytic.com](https://sentryanalytic.com)
-- documentation at [docs.sentryanalytic.com](https://docs.sentryanalytic.com)
+- main platform at [vartovii.com](https://vartovii.com)
+- documentation at [docs.vartovii.com](https://docs.vartovii.com)
 - changelog at
-  [changelog.sentryanalytic.com](https://changelog.sentryanalytic.com)
+  [changelog.vartovii.com](https://changelog.vartovii.com)
 
 ## Notes
 
